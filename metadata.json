@@ -1,0 +1,7 @@
+{
+  "name": "Groomed & Co.",
+  "description": "A premium barber shop booking and management platform with real-time queue tracking, barber profiles, and smart scheduling.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
