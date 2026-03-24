@@ -294,8 +294,8 @@ const HomePage = () => {
             className="max-w-2xl"
           >
             <span className="text-gold font-bold tracking-widest uppercase text-sm mb-4 block">Est. 2024</span>
-            <h1 className="text-6xl md:text-8xl font-display font-bold leading-none mb-6">
-              REDEFINE YOUR <span className="text-gold">STYLE.</span>
+            <h1 className="text-6xl md:text-8xl font-display font-bold leading-none mb-6 uppercase">
+              YOUR HAIRCUT, <span className="text-gold">OUR GOAL.</span>
             </h1>
             <p className="text-xl text-white/60 mb-8 leading-relaxed">
               Experience premium grooming where tradition meets modern excellence. 
